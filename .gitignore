@@ -1,0 +1,25 @@
+# API 키 (절대 공유 금지!)
+.env
+
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+dist/
+client/dist/
+
+# Uploads (임시 파일)
+server/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.log
+
+# TypeScript cache
+*.tsbuildinfo

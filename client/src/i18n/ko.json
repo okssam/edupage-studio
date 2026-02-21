@@ -1,0 +1,159 @@
+{
+    "warning": {
+        "banner": "⚠️ 생성된 결과물은 저장되지 않습니다. 반드시 다운로드해 주세요! 다운로드하지 않으면 사라집니다.",
+        "dismiss": "닫기"
+    },
+    "header": {
+        "brand": "정옥선 AI 넘버원",
+        "org": "한국미래AI협회",
+        "guide": "❗ 사용설명서"
+    },
+    "guide": {
+        "title": "사용설명서",
+        "collapse": "접기 ▲",
+        "expand": "펼치기 ▼",
+        "step1": {
+            "title": "Step 1. 좌측에서 교육 정보를 입력하세요",
+            "desc1": "교육 제목, 대상, 커리큘럼 내용을 작성합니다",
+            "desc2": "브랜드 컬러를 선택하고 로고/이미지를 업로드하세요"
+        },
+        "step2": {
+            "title": "Step 2. [✨ 카피 생성] 버튼을 누르세요",
+            "desc1": "7가지 유형별로 각 3개의 카피 문구가 생성됩니다",
+            "desc2": "마음에 드는 문구를 선택하거나 직접 입력할 수 있습니다"
+        },
+        "step3": {
+            "title": "Step 3. 카피를 확정하고 [🎨 포스터 생성]을 누르세요",
+            "desc1": "Nanobanana AI가 세로형 포스터 7장을 생성합니다",
+            "desc2": "각 포스터를 개별 또는 전체 다운로드할 수 있습니다"
+        },
+        "step4": {
+            "title": "Step 4. 텍스트 복사 & 이미지 다운로드",
+            "desc1": "각 포스터의 카피 텍스트를 복사 버튼으로 복사하세요",
+            "desc2": "⚠️ 다운로드하지 않으면 결과물이 사라집니다!"
+        },
+        "tip1": "Tip: 카피를 직접 수정하거나 추가 입력도 가능합니다",
+        "tip2": "Tip: 포스터가 마음에 안 들면 개별 재생성할 수 있습니다"
+    },
+    "input": {
+        "title": "교육 제목",
+        "titlePlaceholder": "예) AI 실무 활용 완전 정복",
+        "target": "교육 대상",
+        "targetOptions": {
+            "corporate": "기업",
+            "public": "공공기관",
+            "school": "학교",
+            "general": "일반인",
+            "custom": "직접입력"
+        },
+        "duration": "교육 시간",
+        "durationUnit": {
+            "hour": "시간",
+            "day": "일",
+            "week": "주"
+        },
+        "curriculum": "커리큘럼 내용",
+        "curriculumPlaceholder": "모듈별 세션 내용을 입력하세요\n예)\n1모듈: ChatGPT 기초 및 프롬프트 작성\n2모듈: 업무 자동화 실습\n3모듈: AI 도구 통합 활용",
+        "keywords": "핵심 키워드 (최대 10개)",
+        "keywordsPlaceholder": "키워드 입력 후 Enter",
+        "instructorName": "강사명",
+        "instructorOrg": "소속기관",
+        "instructorProfile": "강사 프로필",
+        "instructorProfilePlaceholder": "강사 경력, 전문성, 주요 이력을 입력하세요",
+        "brandSettings": "브랜드 설정",
+        "primaryColor": "주 컬러",
+        "secondaryColor": "보조 컬러",
+        "accentColor": "강조 컬러",
+        "presetTheme": "프리셋 테마",
+        "logoUpload": "로고 업로드",
+        "imageUpload": "이미지 업로드",
+        "imageUploadDesc": "드래그 앤 드롭 또는 클릭하여 업로드 (최대 10장, JPG/PNG/WebP, 2MB 이하)",
+        "imageDesc": "이미지 설명",
+        "imagePlacement": "사용 위치",
+        "placementOptions": {
+            "cover": "커버",
+            "instructor": "강사 소개",
+            "curriculum": "커리큘럼",
+            "benefits": "혜택",
+            "testimonials": "후기",
+            "custom": "직접입력"
+        },
+        "tone": "카피 문구 톤",
+        "toneOptions": {
+            "professional": "전문적",
+            "friendly": "친근한",
+            "passionate": "열정적",
+            "trustworthy": "신뢰감",
+            "innovative": "혁신적"
+        },
+        "style": "포스터 스타일",
+        "styleOptions": {
+            "minimal": "미니멀",
+            "business": "비즈니스",
+            "creative": "크리에이티브",
+            "education": "교육특화"
+        },
+        "generateCopy": "✨ 카피 생성",
+        "generating": "생성 중...",
+        "sampleData": "예시 데이터로 시작하기"
+    },
+    "copy": {
+        "card1": "커버 / 타이틀",
+        "card2": "문제제기 / Why",
+        "card3": "강사 소개",
+        "card4": "커리큘럼 요약",
+        "card5": "기대효과 / 혜택",
+        "card6": "수강 후기 / 신뢰",
+        "card7": "CTA / 등록 안내",
+        "variantA": "안 A",
+        "variantB": "안 B",
+        "variantC": "안 C",
+        "customInput": "직접 입력",
+        "customPlaceholder": "원하는 카피를 직접 작성하세요...",
+        "regenerate": "🔄 다른 문구 생성",
+        "generatePoster": "🎨 포스터 생성",
+        "mainCopy": "메인 카피",
+        "subCopy": "서브 카피",
+        "bodyCopy": "설명 문구",
+        "cta": "CTA 문구",
+        "selectAll": "모두 선택 후 포스터 생성",
+        "notSelected": "카피를 선택하거나 직접입력을 완료하세요"
+    },
+    "poster": {
+        "title": "포스터 미리보기",
+        "card": "포스터",
+        "regenerateCard": "🔄 재생성",
+        "editRequest": "수정 요청 입력...",
+        "editApply": "적용",
+        "copyText": "텍스트 복사",
+        "copyAll": "전체 복사",
+        "copied": "복사됨!",
+        "downloadImage": "📥 이미지 다운로드",
+        "downloadText": "📄 텍스트 다운로드",
+        "downloadAllImages": "📥 전체 이미지 다운로드 (ZIP)",
+        "downloadAllTexts": "📄 전체 텍스트 다운로드",
+        "downloadSelected": "📥 선택 다운로드",
+        "generating": "포스터 생성 중...",
+        "noApiKey": "Nanobanana API 키가 설정되지 않았습니다",
+        "placeholder": "카피를 생성하고 포스터 생성 버튼을 누르세요",
+        "selectForDownload": "다운로드할 포스터 선택",
+        "downloadWarning": "⚠️ 다운로드하지 않으면 사라집니다!"
+    },
+    "theme": {
+        "light": "라이트 모드",
+        "dark": "다크 모드"
+    },
+    "lang": {
+        "ko": "KR",
+        "en": "EN"
+    },
+    "brand": {
+        "preset": {
+            "joksun": "정옥선 AI (기본)",
+            "techBlue": "테크 블루",
+            "eduGreen": "교육 그린",
+            "bizNavy": "비즈니스 네이비",
+            "creativeCorall": "크리에이티브 코랄"
+        }
+    }
+}

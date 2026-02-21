@@ -1,0 +1,37 @@
+{
+    "warning": {
+        "banner": "⚠️ Generated results are not saved. Please download them! They will be lost if not downloaded.",
+        "dismiss": "Dismiss"
+    },
+    "header": {
+        "brand": "Joksun AI No.1",
+        "org": "Korea Future AI Association",
+        "guide": "❗ User Guide"
+    },
+    "input": {
+        "title": "Course Title",
+        "titlePlaceholder": "e.g.) AI Practical Skills Mastery",
+        "target": "Target Audience",
+        "curriculum": "Curriculum Content",
+        "curriculumPlaceholder": "Enter module/session content\ne.g.)\nModule 1: ChatGPT Basics & Prompt Writing\nModule 2: Business Automation Practice\nModule 3: Integrated AI Tool Usage",
+        "keywords": "Keywords (max 10)",
+        "generateCopy": "✨ Generate Copy",
+        "generating": "Generating...",
+        "sampleData": "Start with sample data"
+    },
+    "copy": {
+        "generatePoster": "🎨 Generate Posters",
+        "regenerate": "🔄 Regenerate",
+        "customInput": "Custom Input",
+        "customPlaceholder": "Write your own copy here..."
+    },
+    "poster": {
+        "title": "Poster Preview",
+        "downloadAllImages": "📥 Download All (ZIP)",
+        "downloadAllTexts": "📄 Download All Text",
+        "downloadSelected": "📥 Download Selected",
+        "copied": "Copied!",
+        "generating": "Generating posters...",
+        "placeholder": "Generate copy first, then click Generate Posters"
+    }
+}
